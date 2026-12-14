@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--sea:#0b2a4a;--deep:#061a2f;--red:#e3262e;--foam:#eaf3fb;--bg:light-dark(#ffffff,#071626);--ink:light-dark(#0b1b2b,#e8f0f8);--soft:light-dark(#4a5a6b,#a9bccd);--card:light-dark(#f2f7fc,#0d2238);--line:light-dark(#d7e3ee,#1d3651)}
+:root{color-scheme:light dark;--sea:#0b2a4a;--deep:#061a2f;--red:#e3262e;--green:#16a34a;--green-dark:#12863d;--foam:#eaf3fb;--bg:light-dark(#ffffff,#071626);--ink:light-dark(#0b1b2b,#e8f0f8);--soft:light-dark(#4a5a6b,#a9bccd);--card:light-dark(#f2f7fc,#0d2238);--line:light-dark(#d7e3ee,#1d3651)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -31,9 +31,12 @@ header{background:var(--deep);color:#fff}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
 .logo{font-family:Archivo,sans-serif;font-weight:900;font-size:20px;text-decoration:none}
 .logo b{color:var(--red)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;font-size:17px}
-.btn:focus-visible{outline:3px solid #ffd2d4;outline-offset:3px}
-.btn.sm{min-height:44px;padding:0 18px;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:60px;padding:0 34px;border-radius:999px;background:var(--green);color:#fff;font-weight:800;text-decoration:none;font-size:20px;box-shadow:0 6px 18px rgba(22,160,80,.35)}
+.btn:hover{background:var(--green-dark)}
+.btn:focus-visible{outline:3px solid #b9f0cf;outline-offset:3px}
+.btn.sm{min-height:44px;padding:0 18px;font-size:15px;box-shadow:none}
+.alt{display:inline-block;margin-top:14px;font-size:15px;color:#cfe0f0;text-underline-offset:3px}
+.cta .btn{min-height:64px;font-size:21px}
 .hero{background:linear-gradient(180deg,var(--deep),var(--sea));color:#fff;padding:48px 0 0}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:end}
 .hero p{font-size:18px;color:#cfe0f0;max-width:34em}
@@ -80,6 +83,7 @@ footer{background:var(--deep);color:#9fb8cf;font-size:14px;padding:20px 0 32px;b
       <h1>Grupo de ofertas de hardware no Telegram, de graça</h1>
       <p>O Tubarão Tech | Ofertas de Hardware é um canal de promoções focado em PC: placa de vídeo, processador, memória RAM, monitor, teclado, mouse e setup gamer. Várias ofertas por dia, com o preço antigo, o preço novo e o desconto, direto no seu celular.</p>
       <a class="btn" href="https://t.me/tubarao_tech_oficial" rel="noopener">Entrar no Tubarão Tech no Telegram</a>
+      <br><a class="alt" href="https://whatsapp.com/channel/0029Vb9MSpbLdQeZUK7o3G2B" rel="noopener">Prefere WhatsApp? Siga o canal no WhatsApp</a>
       <p class="note">Grátis, sem cadastro. Você só precisa do app do Telegram.</p>
     </div>
     <svg viewBox="0 0 480 300" role="img" aria-label="Barbatana de tubarão nadando ao lado de uma etiqueta de preço mordida">
@@ -158,6 +162,7 @@ footer{background:var(--deep);color:#9fb8cf;font-size:14px;padding:20px 0 32px;b
     <h2>Quer pagar menos no seu próximo upgrade?</h2>
     <p>Entre no canal e deixe o Tubarão caçar as promoções de hardware pra você.</p>
     <a class="btn" href="https://t.me/tubarao_tech_oficial" rel="noopener">Entrar no canal do Telegram</a>
+    <br><a class="alt" href="https://whatsapp.com/channel/0029Vb9MSpbLdQeZUK7o3G2B" rel="noopener">Ou siga no WhatsApp</a>
   </div>
 </section>
 </main>
